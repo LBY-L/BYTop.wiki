@@ -14,7 +14,7 @@ Now, to apply it run:
 ```sh
 bytop --config YOUR_CONFIG_FILE
 ```
-## Formating code
+## Color Sequence
 
 ### WARINING!
 BYTop uses ANSI Escape Sequences for that reson you need to follow the next format to avoid any issues. If you want to know more about this topic, please see the [original document](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797).
