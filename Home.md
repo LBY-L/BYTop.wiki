@@ -7,6 +7,6 @@ Now, to apply it run:
 ```
 bytop --config YOUR_CONFIG_FILE
 ```
-Advertaising! 
+#### Advertaising! 
 
-The color codes are code in ANSI you can visit the colors [here](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797)
+The color codes are ANSI you can visit the ANSI escape codes [here](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797)
