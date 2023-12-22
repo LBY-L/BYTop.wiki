@@ -1,6 +1,6 @@
 <h1 align="center">Welcome to the BYTop wiki!</h1>
 
-## Create your own Color Config File (CCF)
+## Create your own Color Config File
 First download the [template](https://github.com/LBY-L/BYTop/blob/main/template.json):
 ```sh
 wget https://raw.githubusercontent.com/LBY-L/BYTop/main/template.json
