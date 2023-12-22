@@ -1,16 +1,23 @@
 <h1 align="center">Welcome to the BYTop wiki!</h1>
 
 ## Create your own Color Config File (CCF)
-First you can copy [this template](https://github.com/LBY-L/BYTop/blob/main/template.json)
+First download the [template](https://github.com/LBY-L/BYTop/blob/main/template.json):
+```sh
+wget https://raw.githubusercontent.com/LBY-L/BYTop/main/template.json
+```
+or
+```sh
+curl -O https://raw.githubusercontent.com/LBY-L/BYTop/main/template.json
+```
 
 Now, to apply it run:
-```
+```sh
 bytop --config YOUR_CONFIG_FILE
 ```
 ## Formating code
 
 ### WARINING!
-BYTop uses ANSI Escape Sequences for that reson you need to follow the next format for no have any issues. If you want to know more about this topic, please see the [original document](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797).
+BYTop uses ANSI Escape Sequences for that reson you need to follow the next format to avoid any issues. If you want to know more about this topic, please see the [original document](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797).
 
 Standard escape codes are prefixed with `Escape` the only supported is Unicode:
 - Unicode: `\u001b`
