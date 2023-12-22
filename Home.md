@@ -14,6 +14,7 @@ Now, to apply it run:
 ```sh
 bytop --config YOUR_CONFIG_FILE
 ```
+
 ## Color Sequence
 
 ### WARINING!
